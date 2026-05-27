@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# Files created by uv
+main.py
+
+# Files used for testing and development
+caching.ipynb
+digital-twin-tool-calling.ipynb
+tool-calling.ipynb
+tool-calling copy.ipynb

@@ -1,0 +1,14 @@
+[project]
+name = "twin"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "chromadb>=0.5.23",
+    "gradio>=4.44.1",
+    "ipykernel>=6.29.5",
+    "openai>=2.2.0",
+    "python-dotenv>=1.0.1",
+    "requests>=2.32.4",
+]
